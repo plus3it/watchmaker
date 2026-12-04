@@ -1,2 +1,2 @@
-boto3==1.44.10
+boto3==1.44.16
 pyinstaller==6.22.3
