@@ -312,7 +312,8 @@ class LinuxPlatformManager(PlatformManagerBase):
     """
 
     def _install_from_yum(self, packages):
-        yum_cmd = ["sudo", "yum", "-y", "install"]
+        # Watchmaker already runs as root; sudo fails on hardened sudoers.
+        yum_cmd = ["yum", "-y", "install"]
         if isinstance(packages, list):
             yum_cmd.extend(packages)
         else:
