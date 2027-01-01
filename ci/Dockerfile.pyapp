@@ -1,4 +1,4 @@
-FROM rust:1.100.1-slim AS rust
+FROM rust:1.101.0-slim AS rust
 
 FROM public.ecr.aws/docker/library/almalinux:8@sha256:768bedc30fe0a536adb0a65d2eddb7caad364e514fbddd0ae9e026975f590342
 
